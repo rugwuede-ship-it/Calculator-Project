@@ -1,0 +1,30 @@
+body{
+  font-family: Arial;
+  background-color: black;
+  padding-top: 40px;
+}
+
+.value,.operators,.eval{
+  background-color: rgb(255, 166, 0);
+  border: none;
+  height: 100px;
+  width: 100px;
+  border-radius: 50px;
+  font-size: 30px;
+  margin-right: 8px;
+}
+.js-result{
+  color: white;
+  font-size: 30px;
+  border-bottom: 2px solid grey;
+}
+.clear{
+  background-color: rgb(255, 166, 0);
+  height: 100px;
+  width: 208px;
+  border-radius: 50px;
+  border: none;
+  font-size: 30px;
+  margin-right: 8px;
+}
+
